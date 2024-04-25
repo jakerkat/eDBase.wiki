@@ -1,0 +1,1 @@
+Copyright @ 2011-2024 NYDA Development tool. Todos los Derechos Reservados. NYDA Development tool, logotipo y nombres son marcas comerciales o marcas registradas de NYDA. en Mexico y otros paises. Las imagenes y demas marcas mencionadas pertenecen a sus respectivos propietarios.
